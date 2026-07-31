@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://dm-book.github.io/sitemap.xml
+Sitemap: https://dm-book.github.io/sitemap-pages.xml
